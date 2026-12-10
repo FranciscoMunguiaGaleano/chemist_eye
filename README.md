@@ -238,3 +238,24 @@ The dataset can be found at:
 
 Because Chemist Eye operates as a distributed architecture, **all sensing servers must be active before starting ROS launch files.**
 
+---
+
+## 📜 License
+
+Chemist Eye software is released under the **Apache License 2.0**.
+
+You are free to use, modify, and distribute the software, including for commercial purposes, subject to the terms and conditions of the license.
+
+In particular:
+
+- Appropriate copyright and license notices must be preserved.
+- Modified files must include prominent notices indicating that changes were made.
+- A copy of the Apache License 2.0 must accompany redistributed copies of the software.
+- The license includes an explicit patent grant.
+
+See the [LICENSE](LICENSE) file for the full license text.
+
+**Copyright © 2026 Francisco Munguia Galeano.**
+
+The scientific paper and archived research materials may be subject to separate licensing terms as specified in their respective publication and repository records.
+
